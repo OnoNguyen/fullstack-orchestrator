@@ -24,3 +24,5 @@ only the deeper docs triggered by the current task.
 - Read only the smallest triggered doc set needed for the task.
 - Treat generated docs as routing hints until verified against live git,
   filesystem, test, CI, and deploy state.
+- Explain flows, architecture, and comparisons with a diagram first, then add
+  prose only for evidence, decisions, and next steps.
